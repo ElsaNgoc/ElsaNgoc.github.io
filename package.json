@@ -1,0 +1,31 @@
+{
+  "name": "elsangoc-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "sync": "node scripts/sync-github.mjs",
+    "check:copy": "node scripts/check-copy.mjs",
+    "typecheck": "tsc -b",
+    "build": "npm run check:copy && tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^6.0.3",
+    "@fontsource-variable/plus-jakarta-sans": "^6.0.2",
+    "motion": "^15.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

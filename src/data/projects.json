@@ -1,0 +1,501 @@
+[
+  {
+    "id": "sym-ai-hackathon-reachable",
+    "name": "Reachable",
+    "subtitle": "Accessible Journey Planner",
+    "type": "team",
+    "categories": [
+      "ux"
+    ],
+    "summary": "A step free trip planner for Greater Sydney, built for Sym AI Open 2026 at Macquarie University. It plans the whole trip, including the walk or roll at each end, checks station lifts and explains slopes in plain words.",
+    "focus": "UX/UI of the web app, including map first navigation with hazard pins, trip choices on the map, the phone layout, train line colours and step by step spoken guidance.",
+    "highlights": [],
+    "tags": [
+      "Accessibility",
+      "Inclusive Design",
+      "Map UX",
+      "Mobile UX",
+      "Voice Guidance",
+      "Next.js"
+    ],
+    "tech": [],
+    "topics": [],
+    "liveUrl": "https://reachable-five.vercel.app",
+    "repoUrl": "https://github.com/NhatNguyen3001/Sym-AI-Hackathon-Reachable",
+    "repoName": "NhatNguyen3001/Sym-AI-Hackathon-Reachable",
+    "pinned": true,
+    "screenshots": [
+      {
+        "name": "route-opera-house",
+        "caption": "Route opera house",
+        "desktop": "projects/sym-ai-hackathon-reachable/route-opera-house-desktop.webp",
+        "mobile": "projects/sym-ai-hackathon-reachable/route-opera-house-mobile.webp"
+      },
+      {
+        "name": "home",
+        "caption": "Home",
+        "desktop": "projects/sym-ai-hackathon-reachable/home-desktop.webp",
+        "mobile": "projects/sym-ai-hackathon-reachable/home-mobile.webp"
+      },
+      {
+        "name": "live-updates",
+        "caption": "Live updates",
+        "desktop": "projects/sym-ai-hackathon-reachable/live-updates-desktop.webp",
+        "mobile": "projects/sym-ai-hackathon-reachable/live-updates-mobile.webp"
+      },
+      {
+        "name": "route-lift-out",
+        "caption": "Route lift out",
+        "desktop": "projects/sym-ai-hackathon-reachable/route-lift-out-desktop.webp",
+        "mobile": "projects/sym-ai-hackathon-reachable/route-lift-out-mobile.webp"
+      }
+    ],
+    "screenshotCredit": null
+  },
+  {
+    "id": "sinaptik-prototype",
+    "name": "Sinaptik Mentor Portal",
+    "subtitle": "UX Prototype",
+    "type": "team",
+    "categories": [
+      "ux"
+    ],
+    "summary": "A mentor portal prototype for the EdTech company Sinaptik, designed to fix fragmented collaboration between learners, mentors and AI grading.",
+    "focus": "User flows, page specification, Figma alignment review, dashboard KPIs and most of the prototype build, with English and Bahasa Indonesia.",
+    "highlights": [
+      "**User flows**: mapped the learner AI grading flow and the mentor resolution flow ([user flow doc](https://github.com/ElsaNgoc/sinaptik_prototype/blob/HEAD/docs/user-flow.md))",
+      "**Page specification**: defined the purpose, layout and components of all nine pages ([page spec](https://github.com/ElsaNgoc/sinaptik_prototype/blob/HEAD/docs/prototype-pages-spec.md))",
+      "**Figma alignment review**: compared Figma mockups against the spec and the build, and logged every gap and decision",
+      "**Dashboard & KPI design**: defined completion rate, average score, charts and the triage board formulas ([dashboard formulas](https://github.com/ElsaNgoc/sinaptik_prototype/blob/HEAD/docs/dashboard-formulas.md))",
+      "**Vibe coded prototype**: built the pages with AI pair programming, then refined the dashboard flow, tasks page, learner profile charts, activity logs, chat box and AI marking panel",
+      "**Localisation**: added **Bahasa Indonesia** alongside English"
+    ],
+    "tags": [
+      "UX Design",
+      "User Flows",
+      "Figma → Code",
+      "Dashboard Design",
+      "i18n",
+      "React",
+      "TypeScript"
+    ],
+    "tech": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "React Router 7",
+      "Vercel"
+    ],
+    "topics": [
+      "dashboard",
+      "edtech",
+      "i18n",
+      "prototype",
+      "react",
+      "typescript",
+      "ux-design"
+    ],
+    "liveUrl": "https://sinaptik-prototype.vercel.app",
+    "repoUrl": "https://github.com/ElsaNgoc/sinaptik_prototype",
+    "repoName": "ElsaNgoc/sinaptik_prototype",
+    "pinned": true,
+    "screenshots": [
+      {
+        "name": "dashboard",
+        "caption": "Dashboard",
+        "desktop": "projects/sinaptik-prototype/dashboard-desktop.webp",
+        "mobile": "projects/sinaptik-prototype/dashboard-mobile.webp"
+      },
+      {
+        "name": "course-catalog",
+        "caption": "Course catalog",
+        "desktop": "projects/sinaptik-prototype/course-catalog-desktop.webp",
+        "mobile": "projects/sinaptik-prototype/course-catalog-mobile.webp"
+      },
+      {
+        "name": "inbox",
+        "caption": "Inbox",
+        "desktop": "projects/sinaptik-prototype/inbox-desktop.webp",
+        "mobile": "projects/sinaptik-prototype/inbox-mobile.webp"
+      },
+      {
+        "name": "learner-profile",
+        "caption": "Learner profile",
+        "desktop": "projects/sinaptik-prototype/learner-profile-desktop.webp",
+        "mobile": "projects/sinaptik-prototype/learner-profile-mobile.webp"
+      },
+      {
+        "name": "learners",
+        "caption": "Learners",
+        "desktop": "projects/sinaptik-prototype/learners-desktop.webp",
+        "mobile": "projects/sinaptik-prototype/learners-mobile.webp"
+      },
+      {
+        "name": "marking",
+        "caption": "Marking",
+        "desktop": "projects/sinaptik-prototype/marking-desktop.webp",
+        "mobile": "projects/sinaptik-prototype/marking-mobile.webp"
+      }
+    ],
+    "screenshotCredit": null
+  },
+  {
+    "id": "slimfit-tracker",
+    "name": "Slimfit Tracker",
+    "subtitle": "Workout & Nutrition App",
+    "type": "personal",
+    "categories": [
+      "ux"
+    ],
+    "summary": "A mobile first tracker for workouts, meals, weight and daily habits. It has an auto saving workout logger, a dictionary of 106 Vietnamese foods and three dark themes.",
+    "focus": "",
+    "highlights": [
+      "Designed a simple **three tab structure** (Overview, Workouts, Profile) with bottom navigation on phones and header tabs on desktop",
+      "Built an **auto saving workout logger**, so there is no save button to forget in the middle of a session",
+      "Created a **nutrition dictionary** of 106 Vietnamese foods, searchable without accents, plus each user's own foods",
+      "Designed a **three theme dark interface** (Warm, Cool, Vibrant) with text contrast checked against WCAG",
+      "Covered the main flows with **unit, component and end to end tests**"
+    ],
+    "tags": [
+      "Mobile First UX",
+      "Design Systems",
+      "Next.js",
+      "TypeScript",
+      "Drizzle ORM",
+      "Neon",
+      "Clerk"
+    ],
+    "tech": [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS 4",
+      "Drizzle ORM",
+      "PostgreSQL (Neon)",
+      "Clerk",
+      "Zod",
+      "Vitest",
+      "Testing Library",
+      "Playwright",
+      "Vercel"
+    ],
+    "topics": [
+      "clerk",
+      "drizzle-orm",
+      "fitness",
+      "neon",
+      "nextjs",
+      "nutrition",
+      "typescript"
+    ],
+    "liveUrl": "https://slimfittracker.vercel.app",
+    "repoUrl": "https://github.com/ElsaNgoc/slimfit_tracker",
+    "repoName": "ElsaNgoc/slimfit_tracker",
+    "pinned": true,
+    "screenshots": [
+      {
+        "name": "landing",
+        "caption": "Landing",
+        "desktop": "projects/slimfit-tracker/landing-desktop.webp",
+        "mobile": "projects/slimfit-tracker/landing-mobile.webp"
+      }
+    ],
+    "screenshotCredit": null
+  },
+  {
+    "id": "comicweb",
+    "name": "ComicWeb",
+    "subtitle": "Comic Reading Platform & CMS",
+    "type": "personal",
+    "categories": [
+      "ux"
+    ],
+    "summary": "A comic and manga reading website with a full admin CMS and a soft watercolour visual identity. The owner can manage series and chapters, and change the banner, colours, layout and Vietnamese safe fonts, without touching code.",
+    "focus": "",
+    "highlights": [
+      "Designed the **reader experience**: a calm home page, series pages and a vertical chapter reader",
+      "Built an **admin CMS** so a nontechnical owner can manage content and restyle the site without a developer",
+      "Created an **editable theme system** covering colours, layout, banner and Vietnamese safe fonts",
+      "Set up **image storage on Cloudflare R2**, with only the image URLs kept in PostgreSQL"
+    ],
+    "tags": [
+      "UI Theming",
+      "Typography",
+      "CMS Design",
+      "Next.js",
+      "Prisma",
+      "PostgreSQL",
+      "Cloudflare R2"
+    ],
+    "tech": [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS 4",
+      "Prisma 7",
+      "PostgreSQL (Neon)",
+      "Cloudflare R2",
+      "JWT (jose)",
+      "Vercel"
+    ],
+    "topics": [
+      "cloudflare-r2",
+      "cms",
+      "nextjs",
+      "postgresql",
+      "prisma",
+      "typescript",
+      "ui-design"
+    ],
+    "liveUrl": "https://comic-web-jet.vercel.app",
+    "repoUrl": "https://github.com/ElsaNgoc/ComicWeb",
+    "repoName": "ElsaNgoc/ComicWeb",
+    "pinned": true,
+    "screenshots": [
+      {
+        "name": "home",
+        "caption": "Home",
+        "desktop": "projects/comicweb/home-desktop.webp",
+        "mobile": "projects/comicweb/home-mobile.webp"
+      },
+      {
+        "name": "series",
+        "caption": "Series",
+        "desktop": "projects/comicweb/series-desktop.webp",
+        "mobile": "projects/comicweb/series-mobile.webp"
+      }
+    ],
+    "screenshotCredit": null
+  },
+  {
+    "id": "tuvilaso",
+    "name": "Tử Vi Lá Số",
+    "subtitle": "AI Birth Chart Reader",
+    "type": "personal",
+    "categories": [
+      "ux",
+      "ai"
+    ],
+    "summary": "A web app that turns a Vietnamese Purple Star astrology chart into a personalised four chapter report, written by an AI that may only reason from a classic reference book. I designed the content structure, the survey for each age group and the guest friendly privacy model.",
+    "focus": "",
+    "highlights": [
+      "Designed the **user journey**: paste a chart, answer a short survey, read the report, ask follow up questions",
+      "Wrote a **context survey for each age group** and advice rules for four life stages",
+      "Designed the **prompt flow**, where each chapter receives only the book passages and context it needs",
+      "Built the **web server, storage, sign in and Word export** through AI pair programming with Cursor"
+    ],
+    "tags": [
+      "Content Design",
+      "Personalisation",
+      "Prompt Design",
+      "Python",
+      "OpenAI",
+      "Gemini",
+      "Turso"
+    ],
+    "tech": [
+      "Python",
+      "http.server",
+      "Pydantic",
+      "OpenAI API",
+      "Google Gemini",
+      "pdfplumber",
+      "Word export",
+      "SQLite",
+      "Turso",
+      "Google Sign In",
+      "HTML",
+      "JavaScript",
+      "Lunar JavaScript"
+    ],
+    "topics": [
+      "astrology",
+      "content-design",
+      "gemini",
+      "openai",
+      "prompt-design",
+      "python"
+    ],
+    "liveUrl": null,
+    "repoUrl": "https://github.com/ElsaNgoc/tuvilaso",
+    "repoName": "ElsaNgoc/tuvilaso",
+    "pinned": false,
+    "screenshots": [
+      {
+        "name": "calendar",
+        "caption": "Calendar",
+        "desktop": "projects/tuvilaso/calendar-desktop.webp",
+        "mobile": "projects/tuvilaso/calendar-mobile.webp"
+      },
+      {
+        "name": "home",
+        "caption": "Home",
+        "desktop": "projects/tuvilaso/home-desktop.webp",
+        "mobile": "projects/tuvilaso/home-mobile.webp"
+      }
+    ],
+    "screenshotCredit": null
+  },
+  {
+    "id": "our-memory-web-full-version",
+    "name": "Our Memory",
+    "subtitle": "Private Web App for Couples",
+    "type": "personal",
+    "categories": [
+      "ux"
+    ],
+    "summary": "A private, mobile first web app where two people keep shared memories: a photo gallery, love letters, a shared YouTube playlist and a discovery moodboard. It installs as a PWA and has home screen widgets.",
+    "focus": "",
+    "highlights": [
+      "Designed the **onboarding flow**: create an account, open a space, set your dates, pick a theme and invite your partner with a code",
+      "Built **private spaces for two people**, with access rules enforced in the database",
+      "Created a **theme system** with 10 colour palettes that restyles the whole app, down to the envelopes in the mailbox",
+      "Took the app beyond the browser with **PWA install, push notifications and home screen widgets**"
+    ],
+    "tags": [
+      "Emotional Design",
+      "Mobile First UX",
+      "PWA",
+      "React",
+      "Supabase",
+      "Cloudinary",
+      "Capacitor"
+    ],
+    "tech": [
+      "React 19",
+      "Vite 8",
+      "React Router 7",
+      "Tailwind CSS 3",
+      "TanStack Query",
+      "Supabase",
+      "Cloudinary",
+      "Web Push",
+      "PWA",
+      "Capacitor 8",
+      "Vercel Functions",
+      "Vercel Cron"
+    ],
+    "topics": [
+      "capacitor",
+      "mobile-first",
+      "pwa",
+      "react",
+      "supabase",
+      "tailwindcss",
+      "vite"
+    ],
+    "liveUrl": "https://our--memory.vercel.app",
+    "repoUrl": "https://github.com/NgocElsa05/our_memory_web_full_version",
+    "repoName": "NgocElsa05/our_memory_web_full_version",
+    "pinned": false,
+    "screenshots": [
+      {
+        "name": "welcome",
+        "caption": "Welcome",
+        "desktop": "projects/our-memory-web-full-version/welcome-desktop.webp",
+        "mobile": "projects/our-memory-web-full-version/welcome-mobile.webp"
+      },
+      {
+        "name": "signup",
+        "caption": "Signup",
+        "desktop": "projects/our-memory-web-full-version/signup-desktop.webp",
+        "mobile": "projects/our-memory-web-full-version/signup-mobile.webp"
+      }
+    ],
+    "screenshotCredit": null
+  },
+  {
+    "id": "algothon26-starter-code",
+    "name": "Algothon 2026",
+    "subtitle": "Trading Strategy",
+    "type": "team",
+    "categories": [
+      "ai"
+    ],
+    "summary": "Team USUK's entry for the Susquehanna x UNSW FinTech Society Algothon 2026, an algorithmic trading hackathon.",
+    "focus": "Developing the strategy through AI assisted iteration, logging every experiment, and building a walk forward validation gate that stops us shipping strategies that only look good on public data.",
+    "highlights": [],
+    "tags": [
+      "Analytical Thinking",
+      "Experiment Tracking",
+      "Python",
+      "NumPy",
+      "pandas"
+    ],
+    "tech": [],
+    "topics": [],
+    "liveUrl": null,
+    "repoUrl": "https://github.com/ElsaNgoc/algothon26-starter-code",
+    "repoName": "ElsaNgoc/algothon26-starter-code",
+    "pinned": false,
+    "screenshots": [
+      {
+        "name": "results",
+        "caption": "Results",
+        "desktop": "projects/algothon26-starter-code/results-desktop.webp",
+        "mobile": "projects/algothon26-starter-code/results-mobile.webp"
+      }
+    ],
+    "screenshotCredit": "Backtesting tool we referenced, built by sxndyx"
+  },
+  {
+    "id": "lateam-lifechanger",
+    "name": "Lifechanger Impact AI",
+    "subtitle": "",
+    "type": "team",
+    "categories": [
+      "ux",
+      "ai"
+    ],
+    "summary": "A conversational analytics assistant for a youth mentoring nonprofit, with dashboards inside the chat and impact reports for each audience.",
+    "focus": "Refining the UX/UI and improving the report logic so it surfaces clearer insights.",
+    "highlights": [],
+    "tags": [
+      "UX/UI Design",
+      "Conversational UX",
+      "Dashboard Design"
+    ],
+    "tech": [],
+    "topics": [],
+    "liveUrl": null,
+    "repoUrl": "https://github.com/NhatNguyen3001/LaTeam--LifeChanger",
+    "repoName": "NhatNguyen3001/LaTeam--LifeChanger",
+    "pinned": false,
+    "screenshots": [
+      {
+        "name": "home",
+        "caption": "Home",
+        "desktop": "projects/lateam-lifechanger/home-desktop.webp",
+        "mobile": "projects/lateam-lifechanger/home-mobile.webp"
+      }
+    ],
+    "screenshotCredit": null
+  },
+  {
+    "id": "datafest-2026",
+    "name": "DataFest 2026",
+    "subtitle": "Healthcare Data Exploration",
+    "type": "team",
+    "categories": [
+      "ai"
+    ],
+    "summary": "Early exploratory analysis of hospital encounter and diagnosis data for DataFest 2026.",
+    "focus": "The first notebook, covering missing values, duplicates, summary statistics and diagnosis grouping.",
+    "highlights": [],
+    "tags": [
+      "Exploratory Data Analysis",
+      "Python",
+      "pandas",
+      "Jupyter"
+    ],
+    "tech": [],
+    "topics": [],
+    "liveUrl": null,
+    "repoUrl": null,
+    "repoName": null,
+    "pinned": false,
+    "screenshots": [],
+    "screenshotCredit": null
+  }
+]

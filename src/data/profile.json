@@ -1,0 +1,100 @@
+{
+  "name": "Ha Bao Ngoc Dang",
+  "nickname": "Elsa",
+  "handle": "ElsaNgoc",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/153170423?v=4",
+  "githubUrl": "https://github.com/ElsaNgoc",
+  "bio": "Information Technology graduate (Business Analysis major), Macquarie University (2024 - 07/2026), based in Sydney, Australia.",
+  "status": "Open to Graduate Roles · Business Analyst / UX/UI / Product",
+  "location": "Sydney, Australia",
+  "email": "elsa.eira05@gmail.com",
+  "linkedin": "https://linkedin.com/in/ha-bao-ngoc-dang",
+  "about": [
+    "I work where **product thinking, UX/UI design and AI assisted building** meet. I like taking a messy problem, mapping the people and workflows behind it, designing the experience, and then **vibe coding** it into a working prototype that real users can click through.",
+    "My projects usually start with **user flows, page specs and requirements**, move into **UI design and design to code alignment (Figma → React)**, and end as **working web apps** that I iterate on quickly with AI pair programming tools such as **Cursor**.",
+    "I'm currently growing my skills in **UX research, design systems, business and design analysis, and full stack prototyping**, with a focus on building products that feel thoughtful, friendly and easy to use."
+  ],
+  "whatIDo": [
+    "**UX/UI Design**: user flows, information architecture, wireframe to UI translation, mobile first and responsive layouts, theming and typography",
+    "**Design & Business Analysis**: stakeholder requirements, personas, page specifications, KPI and dashboard definitions, gap analysis between design and build",
+    "**Vibe Coding / AI Assisted Development**: turning specs into working prototypes fast with AI pair programming, while keeping a written change log of what the AI built and why",
+    "**Rapid Prototyping**: clickable, deployed prototypes for user testing and stakeholder demos",
+    "**Localisation (i18n)**: multilingual interfaces (English, Bahasa Indonesia and Vietnamese)"
+  ],
+  "interests": [
+    "Product Design & UX Research",
+    "Design Systems & UI Theming",
+    "Business Analysis & Requirements Engineering",
+    "Dashboards, KPIs & Data Informed Design",
+    "AI Assisted Product Development (Vibe Coding)",
+    "Mobile First & Progressive Web Apps",
+    "EdTech & Learning Experience Design",
+    "Accessibility & Inclusive Design"
+  ],
+  "toolkit": [
+    {
+      "group": "Design & Analysis",
+      "items": [
+        "Figma",
+        "User Flows",
+        "Personas",
+        "Page Specs",
+        "Wireframing",
+        "Information Architecture",
+        "Requirements Analysis",
+        "KPI Design"
+      ]
+    },
+    {
+      "group": "AI Assisted Building",
+      "items": [
+        "Cursor",
+        "AI Pair Programming",
+        "Prompt Driven Development",
+        "AI Change Logs"
+      ]
+    },
+    {
+      "group": "Frontend",
+      "items": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Next.js",
+        "Vite",
+        "Tailwind CSS",
+        "React Router"
+      ]
+    },
+    {
+      "group": "Backend & Data",
+      "items": [
+        "Supabase",
+        "PostgreSQL",
+        "Prisma",
+        "Drizzle ORM",
+        "Neon",
+        "Cloudflare R2",
+        "Cloudinary",
+        "Python",
+        "pandas",
+        "NumPy"
+      ]
+    },
+    {
+      "group": "Deploy & Tools",
+      "items": [
+        "Vercel",
+        "Git",
+        "GitHub",
+        "Capacitor (iOS)",
+        "PWA"
+      ]
+    }
+  ],
+  "achievements": [
+    "**Interactive Visualisation Prize**, DataViz 2025",
+    "**Macquarie x BINUS Exchange**, 2026"
+  ],
+  "closing": "I'm always happy to chat about **UX/UI design, business analysis, product prototyping and building with AI**."
+}

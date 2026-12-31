@@ -1,0 +1,51 @@
+{
+  "username": "ElsaNgoc",
+  "accounts": ["ElsaNgoc", "NgocElsa05"],
+  "topics": {
+    "featured": "portfolio-featured",
+    "hidden": "portfolio-hidden",
+    "team": "portfolio-team",
+    "ux": "portfolio-ux",
+    "ai": "portfolio-ai"
+  },
+  "localAssetsDir": "../../Personal Github/portfolio-assets",
+  "profile": {
+    "nickname": "Elsa",
+    "status": "Open to Graduate Roles · Business Analyst / UX/UI / Product",
+    "location": "Sydney, Australia",
+    "email": "elsa.eira05@gmail.com",
+    "linkedin": "https://linkedin.com/in/ha-bao-ngoc-dang"
+  },
+  "education": [
+    {
+      "school": "Macquarie University",
+      "qualification": "Bachelor of Information Technology, Business Analysis major",
+      "period": "2024 to 07/2026",
+      "status": "Graduated 07/2026",
+      "location": "Sydney, Australia"
+    }
+  ],
+  "pinned": [
+    "Sym-AI-Hackathon-Reachable",
+    "sinaptik_prototype",
+    "slimfit_tracker",
+    "ComicWeb"
+  ],
+  "overrides": {
+    "Sym-AI-Hackathon-Reachable": {
+      "assetsFolder": "reachable",
+      "cover": "route-opera-house"
+    },
+    "LaTeam--LifeChanger": {
+      "assetsFolder": "lifechanger-impact-ai",
+      "categories": ["ux", "ai"]
+    },
+    "sinaptik_prototype": { "cover": "dashboard" },
+    "our_memory_web_full_version": { "cover": "welcome" },
+    "tuvilaso": { "cover": "calendar" },
+    "algothon26-starter-code": {
+      "screenshotsFrom": "ElsaNgoc/algothon-backtester",
+      "screenshotCredit": "Backtesting tool we referenced, built by sxndyx"
+    }
+  }
+}

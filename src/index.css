@@ -1,0 +1,101 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/fraunces/opsz.css';
+@import '@fontsource-variable/plus-jakarta-sans/index.css';
+
+@theme {
+  --color-paper: #f8f7f4;
+  --color-card: #ffffff;
+  --color-mat: #eceae3;
+  --color-ink: #18181b;
+  --color-muted: #52525b;
+  --color-line: #e4e4e7;
+  --color-accent: #2f5d46;
+  --color-wash: #e5ebe3;
+  /* Both families ship a Vietnamese subset; the fallbacks cover it too. */
+  --font-sans: 'Plus Jakarta Sans Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-display: 'Fraunces Variable', 'Iowan Old Style', Cambria, 'Times New Roman', serif;
+  --ease-soft: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+  body {
+    @apply bg-paper font-sans text-base leading-relaxed text-ink antialiased;
+    word-spacing: 0.06em;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display text-balance;
+    font-weight: 400;
+    font-variant-numeric: lining-nums;
+    word-spacing: normal;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  ::selection {
+    background: var(--color-accent);
+    color: var(--color-paper);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto max-w-[78rem] px-5 md:px-10;
+  }
+  .section-title {
+    @apply text-4xl leading-[1.05] tracking-[-0.02em] md:text-6xl;
+  }
+  .link {
+    @apply underline decoration-ink/25 decoration-1 underline-offset-4 transition-colors duration-200 hover:text-accent hover:decoration-accent;
+  }
+  /* Comfortable 44px touch target for standalone text links. */
+  .tap {
+    @apply inline-flex min-h-11 items-center;
+  }
+  .btn {
+    @apply inline-flex min-h-12 items-center justify-center rounded-lg border border-ink/20 px-5 font-medium transition-[color,background-color,border-color,scale] duration-200 ease-soft hover:border-ink active:scale-[0.98];
+  }
+  .btn-primary {
+    @apply border-accent bg-accent text-paper hover:border-ink hover:bg-ink;
+  }
+}
+
+@keyframes drawer {
+  from {
+    transform: translateX(3rem);
+    opacity: 0;
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .drawer[open] {
+    animation: drawer 0.45s var(--ease-soft);
+  }
+  .drawer[open]::backdrop {
+    animation: fade 0.3s ease-out;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+}
