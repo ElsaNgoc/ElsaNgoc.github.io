@@ -5,6 +5,7 @@ import projectsJson from '../data/projects.json'
 export interface Screenshot {
   name: string
   caption: string
+  note?: string
   desktop?: string
   mobile?: string
 }

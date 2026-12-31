@@ -406,16 +406,46 @@
     "pinned": false,
     "screenshots": [
       {
-        "name": "welcome",
-        "caption": "Welcome",
-        "desktop": "projects/our-memory-web-full-version/welcome-desktop.webp",
-        "mobile": "projects/our-memory-web-full-version/welcome-mobile.webp"
+        "name": "home",
+        "caption": "Home",
+        "desktop": "projects/our-memory-web-full-version/home-desktop.webp"
+      },
+      {
+        "name": "discovery-moodboard",
+        "caption": "Discovery moodboard",
+        "desktop": "projects/our-memory-web-full-version/discovery-moodboard-desktop.webp"
+      },
+      {
+        "name": "love-letters",
+        "caption": "Love letters",
+        "desktop": "projects/our-memory-web-full-version/love-letters-desktop.webp"
+      },
+      {
+        "name": "memories-calendar",
+        "caption": "Memories calendar",
+        "desktop": "projects/our-memory-web-full-version/memories-calendar-desktop.webp"
       },
       {
         "name": "signup",
         "caption": "Signup",
         "desktop": "projects/our-memory-web-full-version/signup-desktop.webp",
         "mobile": "projects/our-memory-web-full-version/signup-mobile.webp"
+      },
+      {
+        "name": "special-dates",
+        "caption": "Special dates",
+        "desktop": "projects/our-memory-web-full-version/special-dates-desktop.webp"
+      },
+      {
+        "name": "theme-picker",
+        "caption": "Theme picker",
+        "desktop": "projects/our-memory-web-full-version/theme-picker-desktop.webp"
+      },
+      {
+        "name": "welcome",
+        "caption": "Welcome",
+        "desktop": "projects/our-memory-web-full-version/welcome-desktop.webp",
+        "mobile": "projects/our-memory-web-full-version/welcome-mobile.webp"
       }
     ],
     "screenshotCredit": null
@@ -495,7 +525,7 @@
     "categories": [
       "ai"
     ],
-    "summary": "Early exploratory analysis of hospital encounter and diagnosis data for DataFest 2026.",
+    "summary": "A team analysis of why patients with heart disease, cholesterol disease and type 2 diabetes miss their follow-up visits, presented as a Power BI dashboard.",
     "focus": "The first notebook, covering missing values, duplicates, summary statistics and diagnosis grouping.",
     "highlights": [],
     "tags": [
@@ -510,7 +540,26 @@
     "repoUrl": null,
     "repoName": null,
     "pinned": false,
-    "screenshots": [],
+    "screenshots": [
+      {
+        "name": "overview",
+        "caption": "Overview",
+        "note": "Shows how many patients were lost to follow-up for each condition, and how that changed over time. The yearly rate was higher in 2025 than in 2022 for all three conditions.",
+        "desktop": "projects/datafest-2026/overview-desktop.webp"
+      },
+      {
+        "name": "factors-analysis",
+        "caption": "Factors analysis",
+        "note": "Breaks the missing patients down by race, age, condition and social need. Following the largest group at each step leads to patients aged 65 and over with heart disease.",
+        "desktop": "projects/datafest-2026/factors-analysis-desktop.webp"
+      },
+      {
+        "name": "recommendation",
+        "caption": "Recommendation",
+        "note": "Turns the findings into three actions: video consultations for patients living more than 30 km away, shuttles or travel vouchers where drop-off is high, and reminders for family and caregivers. The team also notes the main limit: the data shows who stopped coming, but not why.",
+        "desktop": "projects/datafest-2026/recommendation-desktop.webp"
+      }
+    ],
     "screenshotCredit": null
   }
 ]

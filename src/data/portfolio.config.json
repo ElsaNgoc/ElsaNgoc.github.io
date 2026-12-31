@@ -42,7 +42,17 @@
     },
     "sinaptik_prototype": { "cover": "dashboard" },
     "slimfit_tracker": { "cover": "overview" },
-    "our_memory_web_full_version": { "cover": "welcome" },
+    "our_memory_web_full_version": { "cover": "home" },
+    "datafest-2026": {
+      "assetsFolder": "datafest-2026",
+      "cover": "overview",
+      "summary": "A team analysis of why patients with heart disease, cholesterol disease and type 2 diabetes miss their follow-up visits, presented as a Power BI dashboard.",
+      "notes": {
+        "overview": "Shows how many patients were lost to follow-up for each condition, and how that changed over time. The yearly rate was higher in 2025 than in 2022 for all three conditions.",
+        "factors-analysis": "Breaks the missing patients down by race, age, condition and social need. Following the largest group at each step leads to patients aged 65 and over with heart disease.",
+        "recommendation": "Turns the findings into three actions: video consultations for patients living more than 30 km away, shuttles or travel vouchers where drop-off is high, and reminders for family and caregivers. The team also notes the main limit: the data shows who stopped coming, but not why."
+      }
+    },
     "tuvilaso": { "cover": "calendar" },
     "algothon26-starter-code": {
       "screenshotsFrom": "ElsaNgoc/algothon-backtester",

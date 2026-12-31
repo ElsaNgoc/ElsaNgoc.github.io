@@ -220,7 +220,8 @@ const captionOf = (name) => {
 
 async function buildProject(entry) {
   const repoName = entry.repo?.split('/')[1]
-  const override = config.overrides[repoName] ?? {}
+  // Projects without a public repo are matched by the slug of their name.
+  const override = config.overrides[repoName ?? slugify(splitTitle(entry.title).name)] ?? {}
   const meta = entry.repo ? await github(`repos/${entry.repo}`, { optional: true }) : null
   // A local token can read private repos, so only public ones may feed the site.
   const isPublic = Boolean(meta && !meta.private)
@@ -248,7 +249,7 @@ async function buildProject(entry) {
     const key = stem.replace(/-(desktop|mobile)$/, '')
     const out = `${slugify(stem)}.webp`
     files.push({ out, load, width: view === 'mobile' ? 480 : 1280 })
-    groups.set(key, { ...groups.get(key), name: key, caption: captionOf(key), [view]: `projects/${id}/${out}` })
+    groups.set(key, { ...groups.get(key), name: key, caption: captionOf(key), note: override.notes?.[key], [view]: `projects/${id}/${out}` })
   }
   const screenshots = [...groups.values()].sort(
     (a, b) => Number(b.name === (override.cover ?? 'home')) - Number(a.name === (override.cover ?? 'home')),
@@ -264,7 +265,7 @@ async function buildProject(entry) {
       subtitle,
       type: entry.type,
       categories: categoriesFor({ ...entry, tags }, topics, override),
-      summary: entry.summary || summaryOf(md) || clean((isPublic && meta.description) || ''),
+      summary: override.summary || entry.summary || summaryOf(md) || clean((isPublic && meta.description) || ''),
       focus: entry.focus,
       highlights: bullets(section(parts, /^role/i))
         .slice(0, 6)

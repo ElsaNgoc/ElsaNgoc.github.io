@@ -77,7 +77,9 @@ export function CaseStudy({ project, onClose }: { project: Project; onClose: () 
                         <img src={asset(shot.mobile)} alt={`${shot.caption}, mobile view`} loading="lazy" width={480} height={1039} className={`h-auto min-w-0 rounded-lg border border-ink/10 ${shot.desktop ? 'flex-[370_1_0%]' : 'max-w-60'}`} />
                       )}
                     </div>
-                    <figcaption className="mt-2 text-sm text-muted">{shot.caption}</figcaption>
+                    <figcaption className="mt-3 max-w-[65ch] text-muted">
+                      {shot.note ? <><strong className="font-semibold text-ink">{shot.caption}.</strong> {shot.note}</> : <span className="text-sm">{shot.caption}</span>}
+                    </figcaption>
                   </figure>
                 ))}
               </div>
