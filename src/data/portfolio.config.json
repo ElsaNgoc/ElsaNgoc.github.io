@@ -47,6 +47,8 @@
       "assetsFolder": "datafest-2026",
       "cover": "overview",
       "summary": "A team analysis of why patients with heart disease, cholesterol disease and type 2 diabetes miss their follow-up visits, presented as a Power BI dashboard.",
+      "focus": "Working on the team's Power BI dashboard, and writing the first notebook, covering missing values, duplicates, summary statistics and diagnosis grouping.",
+      "tags": ["Power BI", "Exploratory Data Analysis", "Python", "pandas", "Jupyter"],
       "notes": {
         "overview": "Shows how many patients were lost to follow-up for each condition, and how that changed over time. The yearly rate was higher in 2025 than in 2022 for all three conditions.",
         "factors-analysis": "Breaks the missing patients down by race, age, condition and social need. Following the largest group at each step leads to patients aged 65 and over with heart disease.",

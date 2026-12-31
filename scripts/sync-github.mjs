@@ -234,11 +234,11 @@ async function buildProject(entry) {
   const { name, subtitle } = splitTitle(entry.title || sections(md, 1)[0]?.title || repoName)
   const id = slugify(repoName ?? name)
   const topics = isPublic ? meta.topics : []
-  const tags = entry.tags.length
+  const tags = override.tags ?? (entry.tags.length
     ? entry.tags
     : codes(section(parts, /tech stack/i)).length
       ? codes(section(parts, /tech stack/i)).slice(0, 8)
-      : topics.filter((t) => !t.startsWith('portfolio-'))
+      : topics.filter((t) => !t.startsWith('portfolio-')))
 
   // Pair "<name>-desktop" and "<name>-mobile" files into one gallery item.
   const groups = new Map()
@@ -266,7 +266,7 @@ async function buildProject(entry) {
       type: entry.type,
       categories: categoriesFor({ ...entry, tags }, topics, override),
       summary: override.summary || entry.summary || summaryOf(md) || clean((isPublic && meta.description) || ''),
-      focus: entry.focus,
+      focus: override.focus || entry.focus,
       highlights: bullets(section(parts, /^role/i))
         .slice(0, 6)
         .map((b) => b.replace(/\]\((?!https?:)([^)]+)\)/g, (_, file) => `](${meta.html_url}/blob/HEAD/${file})`)),
