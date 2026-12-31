@@ -41,6 +41,7 @@
       "categories": ["ux", "ai"]
     },
     "sinaptik_prototype": { "cover": "dashboard" },
+    "slimfit_tracker": { "cover": "overview" },
     "our_memory_web_full_version": { "cover": "welcome" },
     "tuvilaso": { "cover": "calendar" },
     "algothon26-starter-code": {

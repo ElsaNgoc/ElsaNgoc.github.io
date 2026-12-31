@@ -195,10 +195,25 @@
     "pinned": true,
     "screenshots": [
       {
+        "name": "overview",
+        "caption": "Overview",
+        "desktop": "projects/slimfit-tracker/overview-desktop.webp"
+      },
+      {
         "name": "landing",
         "caption": "Landing",
         "desktop": "projects/slimfit-tracker/landing-desktop.webp",
         "mobile": "projects/slimfit-tracker/landing-mobile.webp"
+      },
+      {
+        "name": "profile",
+        "caption": "Profile",
+        "desktop": "projects/slimfit-tracker/profile-desktop.webp"
+      },
+      {
+        "name": "workouts",
+        "caption": "Workouts",
+        "desktop": "projects/slimfit-tracker/workouts-desktop.webp"
       }
     ],
     "screenshotCredit": null
